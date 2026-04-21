@@ -1,0 +1,1 @@
+Trong Spring Boot, chúng ta không cần khai báo version cho các thư viện vì Spring Boot sử dụng cơ chế Dependency Management thông qua BOM (spring-boot-dependencies) để quản lý sẵn các phiên bản tương thích. Điều này giúp giảm cấu hình thủ công, tránh xung đột thư viện và đảm bảo hệ thống hoạt động ổn định.
